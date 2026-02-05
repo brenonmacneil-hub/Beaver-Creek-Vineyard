@@ -1,0 +1,11 @@
+Beaver-Creek-Vineyard-site
+│
+├── index.html
+├── stay.html
+├── events.html
+├── spirits.html
+├── about.html
+├── contact.html
+└── assets/
+    ├── styles.css
+    └── site.js
